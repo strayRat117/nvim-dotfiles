@@ -65,6 +65,7 @@ require("lazy").setup({
     require("plugins.wakatime"),     -- Time tracking
 
 }, {
+    rocks = { enabled = false },
     ui = {
         icons = vim.g.have_nerd_font and {} or {
             cmd = "⌘",

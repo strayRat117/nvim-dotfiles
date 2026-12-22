@@ -11,9 +11,6 @@ return {
         "MunifTanjim/nui.nvim",
     },
     lazy = false,
-    keys = {
-        { "<leader>e", "<cmd>Neotree toggle<CR>", desc = "Toggle NeoTree", silent = true },
-    },
     config = function()
         require("neo-tree").setup({
             source_selector = {

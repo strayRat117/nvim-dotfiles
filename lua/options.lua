@@ -76,3 +76,22 @@ vim.g.netrw_liststyle = 3
 -- Custom Highlights
 -- ----------------------------------------------------------------
 vim.api.nvim_set_hl(0, "DashboardHeader", { fg = "#fabd2f" })
+
+-- ----------------------------------------------------------------
+-- Provider Settings
+-- ----------------------------------------------------------------
+-- Use a dedicated venv so the Python provider has pynvim available
+-- without touching system Python packages.
+vim.g.python3_host_prog = vim.fn.expand("~/.local/share/nvim/venv/bin/python3")
+
+-- Perl and Ruby providers are not used
+vim.g.loaded_perl_provider = 0
+vim.g.loaded_ruby_provider = 0
+
+-- Go template filetype detection (used by treesitter/gopls)
+vim.filetype.add({
+    extension = {
+        gotmpl = "gotmpl",
+        gohtml = "gotmpl",
+    },
+})

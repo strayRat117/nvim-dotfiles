@@ -9,8 +9,9 @@ return {
         main = "nvim-treesitter.config",
         opts = {
             ensure_installed = {
-                "bash", "c", "diff", "html", "lua", "luadoc",
-                "markdown", "markdown_inline", "query", "vim", "vimdoc",
+                "bash", "c", "diff", "go", "gomod", "gotmpl", "html",
+                "lua", "luadoc", "markdown", "markdown_inline", "python",
+                "query", "vim", "vimdoc",
             },
             auto_install = true,
             highlight = {

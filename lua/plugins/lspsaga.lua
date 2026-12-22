@@ -29,15 +29,5 @@ return {
                 auto_save = true,
             },
         })
-
-        -- Keymaps
-        local keymap = vim.keymap.set
-        keymap("n", "K", "<cmd>Lspsaga hover_doc<CR>")
-        keymap("n", "gd", "<cmd>Lspsaga goto_definition<CR>")
-        keymap("n", "gr", "<cmd>Lspsaga finder<CR>")
-        keymap("n", "<leader>rn", "<cmd>Lspsaga rename<CR>")
-        keymap({ "n", "v" }, "<leader>ca", "<cmd>Lspsaga code_action<CR>")
-        keymap("n", "[d", "<cmd>Lspsaga diagnostic_jump_prev<CR>")
-        keymap("n", "]d", "<cmd>Lspsaga diagnostic_jump_next<CR>")
     end,
 }
